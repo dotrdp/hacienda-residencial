@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Airbnb-inspired tokens */
+    --background: 0 0% 100%;            /* #FFFFFF */
+    --foreground: 0 0% 13%;             /* #222222 */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+    --primary: 349 100% 61%;            /* #FF385C */
+    --primary-hover: 345 91% 46%;       /* #E00B41 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 97%;              /* #F7F7F7 */
+    --secondary-foreground: 0 0% 13%;
+    --muted: 0 0% 97%;                  /* #F7F7F7 */
+    --muted-foreground: 0 0% 44%;       /* #717171 */
+    --accent: 0 0% 97%;
+    --accent-foreground: 0 0% 13%;
+    --border: 0 0% 87%;                 /* #DDDDDD */
+    --hairline: 0 0% 92%;               /* #EBEBEB */
+    --input: 0 0% 87%;
+    --ring: 0 0% 13%;
+    --radius: 0.875rem;                 /* 14px */
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scrollbar-gutter: stable;
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.15);
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  /* Soft fallback behind every photo so a broken image never shows */
+  .img-fallback {
+    background-color: #f1efec;
+    background-image:
+      radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.7), transparent 55%),
+      linear-gradient(135deg, #f4f1ec 0%, #e9e4dc 100%);
+  }
+}

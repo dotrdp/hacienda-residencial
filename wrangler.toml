@@ -1,0 +1,5 @@
+# OPCIONAL: solo si quieres desplegar desde la terminal con `npx wrangler pages deploy`.
+# La integración con Git de Cloudflare Pages NO necesita este archivo.
+name = "hacienda-residencial"
+pages_build_output_dir = "./dist"
+compatibility_date = "2025-01-01"

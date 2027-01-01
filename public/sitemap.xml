@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hacienda-residencial.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hacienda-residencial.com/?zona=centro&amp;tipo=departamentos</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hacienda-residencial.com/?zona=cholula&amp;tipo=departamentos</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hacienda-residencial.com/?zona=centro&amp;tipo=oficinas</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hacienda-residencial.com/?zona=cholula&amp;tipo=oficinas</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hacienda-residencial.com/aviso-de-privacidad</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://hacienda-residencial.com/terminos-de-renta</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>
